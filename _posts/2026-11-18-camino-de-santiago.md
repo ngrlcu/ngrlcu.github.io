@@ -72,6 +72,10 @@ At about 1,500 m, the highest point of the Camino Francés, stands the Cruz de F
 
 {% include figure.html src="/assets/img/journal/camino-2026/34.jpg" caption="The Cruz de Ferro." %}
 
+{% include figure.html src="/assets/img/journal/camino-2026/55.jpg" caption="The Montes de León in autumn." size="full" %}
+
+{% include figure.html src="/assets/img/journal/camino-2026/56.jpg" caption="Oak woods in the mountains." size="wide" %}
+
 Below the mountains lies the Bierzo, a valley of vineyards that in November had turned red.
 
 {% include figure.html src="/assets/img/journal/camino-2026/39.jpg" caption="Vineyards in the Bierzo." size="wide" %}
@@ -96,8 +100,12 @@ The town itself was moved. In the 1960s the Miño was dammed to create the Beles
 
 {% include figure.html src="/assets/img/journal/camino-2026/49.jpg" caption="The reservoir below Portomarín, with the water low." %}
 
+Then the last days through the woods, more and more of them eucalyptus as Santiago gets closer.
+
+{% include figure.html src="/assets/img/journal/camino-2026/57.jpg" caption="In the woods, a few days from Santiago." size="wide" %}
+
 ## Santiago
 
 When we arrived, the sky miraculously opened above our heads for a few minutes. That was just long enough for the customary photos, and to enjoy the moment we had waited for so long.
 
-{% include gallery.html images="/assets/img/journal/camino-2026/52.jpg, /assets/img/journal/camino-2026/53.jpg" ratios="0.75, 0.75" caption="The shoes, after the last kilometre; with the Compostela, in front of the cathedral." size="wide" %}
+{% include gallery.html images="/assets/img/journal/camino-2026/58.jpg, /assets/img/journal/camino-2026/52.jpg, /assets/img/journal/camino-2026/53.jpg" ratios="0.662, 0.75, 0.75" caption="The cathedral from the steps of the Obradoiro; the shoes, after the last kilometre; with the Compostela." size="wide" %}
