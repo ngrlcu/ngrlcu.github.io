@@ -356,20 +356,15 @@ figcaption {
 .wigner canvas { height: 260px; }
 
 /* ─────────────────────────────────────────────────────────────
-   Front page: research threads and journal strip
+   Front page: journal strip
    ───────────────────────────────────────────────────────────── */
-.threads li { padding: 14px 0; }
-.threads li:first-child { padding-top: 0; }
-.threads h3 { font-family: var(--serif); font-size: 1.3rem; line-height: 1.3; letter-spacing: -0.005em; }
-.threads p { margin: 4px 0 0; color: var(--muted); text-wrap: pretty; }
-.threads .src { color: var(--fg); white-space: nowrap; }
 .strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .strip a { text-decoration: none; }
 .strip img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: var(--tint); margin-bottom: 10px; }
 .strip-title { display: block; font-family: var(--serif); font-size: 1.1rem; line-height: 1.25; }
 .strip a:hover .strip-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .strip .when { font-size: .8125rem; color: var(--faint); }
-@media (max-width: 560px) { .strip { gap: 10px; } .strip-title { font-size: 1rem; } .threads .src { white-space: normal; } }
+@media (max-width: 560px) { .strip { gap: 10px; } .strip-title { font-size: 1rem; } }
 
 /* A journal cover grows into its post when you open it (browsers that support
    cross-document view transitions; the others simply load the page). */

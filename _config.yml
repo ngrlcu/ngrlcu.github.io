@@ -5,8 +5,8 @@ title: Luca Nigro
 subtitle: Quantum physicist   # shown in grey under the name in the header
 tagline: Physicist — quantum dynamics, computation, and the odd photograph.
 description: >-
-  Luca Nigro, quantum physicist in Milan. Quantum reservoir computing with
-  neutral-atom arrays, quantum optimisation for energy, and a travel journal.
+  Luca Nigro, quantum physicist in Milan. Quantum simulation, quantum
+  optimisation and quantum machine learning, and a travel journal.
 lang: en
 
 # For a user site (repo named <username>.github.io): url is https://<username>.github.io and baseurl is "".

@@ -7,7 +7,7 @@
   "jobTitle": "Quantum physicist",
   "description": {{ site.description | strip | jsonify }},
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "Università degli Studi di Milano" },
-  "knowsAbout": ["Quantum computing", "Quantum reservoir computing", "Quantum machine learning", "Neutral-atom arrays", "Quantum annealing", "Open quantum systems"],
+  "knowsAbout": ["Quantum computing", "Quantum simulation", "Quantum optimisation", "Quantum machine learning"],
   "sameAs": [{% assign first = true %}{% for l in site.links %}{% if l.url contains "http" and l.title != "arXiv" %}{% unless first %}, {% endunless %}{{ l.url | jsonify }}{% assign first = false %}{% endif %}{% endfor %}]
 }
 </script>

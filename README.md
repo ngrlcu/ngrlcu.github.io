@@ -24,7 +24,6 @@ Settings → Pages → Custom domain.
 |---|---|
 | Name, links, email, portrait | `_config.yml` |
 | Bio and "Now" | `index.html` |
-| Research threads on the front page | `_data/research.yml` |
 | Picture shown when a link is shared | `assets/img/card.png`; `image:` in each post |
 | News items on the front page | `_data/news.yml` |
 | CV | `_data/cv.yml` (+ the PDF at `assets/files/Luca_Nigro_CV.pdf`) |
