@@ -64,21 +64,27 @@ sections:
       - when: Jul 2026
         what: MDPI Entropy Conference
         where: Barcelona — talk
+        note: "*Quantum reservoir computing via intrinsic and engineered non-unital dynamics*"
       - when: Mar 2025
         what: APS Global Physics Summit
         where: Anaheim — talk
+        note: "*Benchmarking quantum computing for the wind farm layout optimization problem*"
       - when: Sep 2024
         what: DICE 2024
         where: Castiglioncello — poster
+        note: "*Quantum digital simulation of the nuclear de-excitation of tritium*"
       - when: Sep 2024
         what: EQAI Summer School
         where: Lignano Sabbiadoro — poster
+        note: "*Enforcing fading memory of noisy quantum echo state networks*"
       - when: Mar 2024
         what: APS March Meeting
         where: Minneapolis — talk
+        note: "*Quantum digital simulation of the nuclear de-excitation of tritium*"
       - when: Dec 2023
         what: CINECA HPC & QC Workshop
         where: Bologna — talk
+        note: "*Hybrid quantum-classical algorithms for quantum simulation*"
 
   - title: Schools
     items:

@@ -1,0 +1,13 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ site.author.name | jsonify }},
+  "url": {{ '/' | absolute_url | jsonify }},
+  "jobTitle": "Quantum physicist",
+  "description": {{ site.description | strip | jsonify }},
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Università degli Studi di Milano" },
+  "knowsAbout": ["Quantum computing", "Quantum reservoir computing", "Quantum machine learning", "Neutral-atom arrays", "Quantum annealing", "Open quantum systems"],
+  "sameAs": [{% assign first = true %}{% for l in site.links %}{% if l.url contains "http" and l.title != "arXiv" %}{% unless first %}, {% endunless %}{{ l.url | jsonify }}{% assign first = false %}{% endif %}{% endfor %}]
+}
+</script>

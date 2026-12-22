@@ -1,6 +1,7 @@
 ---
 layout: default
-title: About
+title: Luca Nigro, quantum physicist
+seo_title_only: true
 ---
 <canvas class="sky" aria-hidden="true"></canvas>
 <script src="{{ '/assets/js/sky.js' | relative_url }}" defer></script>
@@ -8,10 +9,18 @@ title: About
   {%- if site.portrait and site.portrait != "" %}
   <img class="portrait" src="{{ site.portrait | relative_url }}" alt="{{ site.author.name }}" width="96" height="96">
   {%- endif %}
-  <p class="lede">Building quantum algorithms for real problems.</p>
+  <h1 class="lede">Building quantum algorithms for real problems.</h1>
   <p>
-    Away from the desk I take photos around the world and keep a <a href="{{ '/journal/' | relative_url }}">journal</a> of
-    places.
+    I am a physicist in Milan, working on quantum computing: algorithms for
+    machine learning, optimisation and simulation, developed for neutral-atom
+    arrays, superconducting processors and quantum annealers. I did my PhD at the
+    University of Milan with Enrico Prati, co-funded by Eni, on quantum computing
+    for the energy industry, with six months at
+    <a href="https://ifisc.uib-csic.es">IFISC</a> in Palma de Mallorca.
+  </p>
+  <p>
+    Away from the desk I take photos around the world and keep a
+    <a href="{{ '/journal/' | relative_url }}">journal</a> of places.
   </p>
   <ul class="inline-links">
     {%- for l in site.links %}
@@ -21,11 +30,40 @@ title: About
 </section>
 
 <section>
+  <h2 class="label">Research <a class="label-link" href="{{ '/papers/' | relative_url }}">All papers →</a></h2>
+  <ul class="threads">
+    {%- for r in site.data.research %}
+    <li>
+      <h3>{{ r.title }}</h3>
+      <p>{{ r.text }} <a class="src" href="{{ r.paper }}">{{ r.venue }}</a></p>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section>
   <h2 class="label">Now</h2>
   <p>
-    On my way towards Santiago de Compostela.
+    Thesis submitted; I defend it in January 2027. Back from
+    <a href="{{ '/journal/2026/camino-de-santiago/' | relative_url }}">walking to Santiago</a>.
   </p>
 </section>
+
+{%- if site.posts.size > 0 %}
+<section>
+  <h2 class="label">From the journal <a class="label-link" href="{{ '/journal/' | relative_url }}">All entries →</a></h2>
+  <div class="strip">
+    {%- for post in site.posts limit: 3 %}
+    {%- assign csrc = post.cover | relative_url %}{% assign cstem = csrc | remove: ".jpg" %}
+    <a href="{{ post.url | relative_url }}">
+      {%- if post.cover %}{% if post.avif %}<picture><source type="image/avif" srcset="{{ cstem }}-1200.avif">{% endif %}<img src="{{ csrc }}" alt="" loading="lazy" decoding="async" style="view-transition-name: {{ post.slug }}">{% if post.avif %}</picture>{% endif %}{% endif %}
+      <span class="strip-title">{{ post.title }}</span>
+      <span class="when">{{ post.date | date: "%b %Y" }}</span>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
 
 {%- if site.data.news %}
 <section>
@@ -37,16 +75,3 @@ title: About
   </ul>
 </section>
 {%- endif %}
-
-{%- if site.posts.size > 0 %}
-<section>
-  <h2 class="label">From the journal <a class="label-link" href="{{ '/journal/' | relative_url }}">All entries →</a></h2>
-  <ul class="rows">
-    {%- for post in site.posts limit: 3 %}
-    <li class="row"><span class="when">{{ post.date | date: "%b %Y" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
-    {%- endfor %}
-  </ul>
-</section>
-{%- endif %}
-
-<p class="visits" id="visits" hidden><span data-n></span> visitors so far</p>

@@ -2,11 +2,11 @@
 #  Site settings — edit these first
 # ─────────────────────────────────────────────────────────────
 title: Luca Nigro
-subtitle: PhD in Physics   # shown in grey under the name in the header
+subtitle: Quantum physicist   # shown in grey under the name in the header
 tagline: Physicist — quantum dynamics, computation, and the odd photograph.
 description: >-
-  Luca Nigro — PhD student in physics in Milan, working on analog quantum
-  reservoir computing with Rydberg atom arrays and quantum computing for energy.
+  Luca Nigro, quantum physicist in Milan. Quantum reservoir computing with
+  neutral-atom arrays, quantum optimisation for energy, and a travel journal.
 lang: en
 
 # For a user site (repo named <username>.github.io): url is https://<username>.github.io and baseurl is "".
@@ -23,6 +23,8 @@ portrait: ""               # e.g. /assets/img/portrait.jpg
 
 # Links under the bio on the About page (and in the footer).
 links:
+  - title: Email
+    url: "mailto:l.nigro1836@gmail.com"
   - title: Google Scholar
     url: "https://scholar.google.com/citations?user=Ys6rJ8gAAAAJ"
   - title: arXiv
@@ -35,8 +37,6 @@ links:
     url: "https://www.instagram.com/luca_nigro_ph/"
   - title: ORCID
     url: "https://orcid.org/0009-0004-1219-9608"
-  - title: Email
-    url: "mailto:l.nigro1836@gmail.com"
 
 # ─────────────────────────────────────────────────────────────
 #  Build settings — normally no need to touch
@@ -49,9 +49,18 @@ kramdown:
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
 feed:
   path: journal/feed.xml
+# Explicit, so posts keep their layout wherever the site is built.
+# `image` is the picture shown when a link is shared; posts set their own.
+defaults:
+  - scope: { path: "" }
+    values: { image: /assets/img/card.png }
+  - scope: { path: "", type: posts }
+    values: { layout: post }
 exclude:
+  - tools
   - README.md
   - Gemfile
   - Gemfile.lock

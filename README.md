@@ -24,13 +24,13 @@ Settings → Pages → Custom domain.
 |---|---|
 | Name, links, email, portrait | `_config.yml` |
 | Bio and "Now" | `index.html` |
+| Research threads on the front page | `_data/research.yml` |
+| Picture shown when a link is shared | `assets/img/card.png`; `image:` in each post |
 | News items on the front page | `_data/news.yml` |
-| CV | `_data/cv.yml` (+ put your PDF at `assets/cv.pdf`) |
+| CV | `_data/cv.yml` (+ the PDF at `assets/files/Luca_Nigro_CV.pdf`) |
 | Papers | `_data/papers.yml` |
 | Journal categories | `_data/categories.yml` |
 | Colours, fonts, spacing | `assets/css/style.css` (tokens at the top) |
-
-The CV, papers and news are placeholder examples: check every date and detail.
 
 ## Writing a journal entry
 
@@ -40,7 +40,7 @@ Create `_posts/YYYY-MM-DD-short-name.md`:
 ---
 title: Three days in Sarajevo
 dek: One-line standfirst shown under the title and on the index.
-category: travel          # travel | photo | notes (see _data/categories.yml)
+category: travel          # travel | notes (see _data/categories.yml)
 location: Bosnia and Herzegovina
 cover: /assets/img/journal/sarajevo/cover.jpg
 featured: true            # optional: pins it as the big entry on /journal/
@@ -71,8 +71,8 @@ the JPEG is the fallback. Put `avif: true` in a post's front matter only once
 the AVIF copies exist next to its photos, otherwise leave it out and the JPEGs
 are used.
 
-The four sample posts and `assets/img/journal/*` are placeholders; delete them
-when you have your own.
+After adding photos run `python3 tools/dims.py` once: it records their sizes in
+`_data/dims.yml`, so the page does not jump while they load.
 
 ## Preview locally (optional)
 

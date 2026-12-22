@@ -2,6 +2,7 @@
 layout: default
 title: CV
 permalink: /cv/
+description: Curriculum vitae of Luca Nigro, quantum physicist. Research, education, talks and skills.
 ---
 <header class="page-head">
   <h1>Curriculum vitae</h1>
@@ -16,6 +17,9 @@ permalink: /cv/
 </figure>
 <script type="module">
   const el = document.querySelector("[data-wigner]");
+  // Without WebGL the plot cannot be drawn: hide the figure rather than leave a gap.
+  const gl = document.createElement("canvas").getContext("webgl2");
+  if (!gl) el.hidden = true; else gl.getExtension("WEBGL_lose_context")?.loseContext();
   const load = () => import("{{ '/assets/js/wigner.js' | relative_url }}").then(m => m.mount(el)).catch(() => { el.hidden = true; });
   const io = new IntersectionObserver(e => { if (e[0].isIntersecting) { io.disconnect(); load(); } }, { rootMargin: "200px" });
   io.observe(el);

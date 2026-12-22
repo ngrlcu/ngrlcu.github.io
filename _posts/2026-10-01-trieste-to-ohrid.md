@@ -7,6 +7,7 @@ dek: A road trip down the Balkans, from Slovenia to Albania.
 category: travel
 location: Italy → North Macedonia
 cover: /assets/img/journal/balkans-2026/cover.jpg
+image: /assets/img/journal/balkans-2026/cover.jpg   # shown when the link is shared
 cover_alt: The Black Lake in Durmitor, Montenegro, with Međed rising behind it.
 cover_caption: The Black Lake, Durmitor.
 featured: true

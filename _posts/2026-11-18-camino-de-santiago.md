@@ -7,6 +7,7 @@ dek: The Camino Francés on foot, from Burgos to Santiago, autumn 2026.
 category: travel
 location: Burgos → Santiago de Compostela
 cover: /assets/img/journal/camino-2026/cover.jpg
+image: /assets/img/journal/camino-2026/cover.jpg   # shown when the link is shared
 cover_alt: A yellow scallop shell and the words Buen Camino painted on the wall of a house.
 cover_caption: Buen Camino, on the Meseta.
 featured: true

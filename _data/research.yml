@@ -1,0 +1,20 @@
+# Research threads on the front page. `paper` links the result quoted in `text`.
+- title: Quantum reservoir computing
+  text: >-
+    Dissipation is usually the enemy. Engineered well, it is the memory that lets a
+    quantum system process signals in time: five neutral atoms are enough to solve
+    the Mackey-Glass time series, with no external classical buffer.
+  paper: "https://arxiv.org/abs/2609.28441"
+  venue: arXiv, 2026
+- title: Optimisation for energy
+  text: >-
+    Where to put the turbines of a wind farm, solved by quantum annealing an order
+    of magnitude faster than Gurobi, for at most 3% less power.
+  paper: "https://doi.org/10.1002/qute.202500358"
+  venue: Advanced Quantum Technologies, 2025
+- title: Nuclear physics on quantum circuits
+  text: >-
+    A complete nuclear transition in tritium on a gate-based quantum computer, from
+    state preparation to the magnetic-dipole transition probability.
+  paper: "https://doi.org/10.1002/qute.202400371"
+  venue: Advanced Quantum Technologies, 2025

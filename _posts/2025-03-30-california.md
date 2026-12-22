@@ -7,6 +7,7 @@ dek: Exploring the national parks, March 2025.
 category: travel
 location: California
 cover: /assets/img/journal/california-2025/cover.jpg
+image: /assets/img/journal/california-2025/cover.jpg   # shown when the link is shared
 cover_alt: A sand dune ridge in the Kelso Dunes at sunset, half in shadow.
 cover_caption: Kelso Dunes, Mojave National Preserve.
 ---

@@ -7,6 +7,7 @@ dek: From Bologna to Florence on foot, August 2025.
 category: travel
 location: Emilia-Romagna → Tuscany
 cover: /assets/img/journal/via-degli-dei-2025/cover.jpg
+image: /assets/img/journal/via-degli-dei-2025/cover.jpg   # shown when the link is shared
 cover_alt: A walker on a dirt track through a dry, golden meadow under a pale sky.
 cover_caption: Past Monte Senario, on the fifth afternoon.
 ---
